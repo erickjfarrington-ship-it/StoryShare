@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(35, 20%, 97%);
+  --foreground: hsl(213, 31%, 18%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(213, 31%, 18%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(213, 31%, 18%);
+  --primary: hsl(25, 75%, 47%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(35, 35%, 85%);
+  --secondary-foreground: hsl(213, 31%, 18%);
+  --muted: hsl(35, 15%, 92%);
+  --muted-foreground: hsl(215, 13%, 50%);
+  --accent: hsl(35, 35%, 85%);
+  --accent-foreground: hsl(213, 31%, 18%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(35, 20%, 87%);
+  --input: hsl(35, 20%, 87%);
+  --ring: hsl(25, 75%, 47%);
+  --chart-1: hsl(25, 75%, 47%);
+  --chart-2: hsl(159, 78%, 36%);
+  --chart-3: hsl(42, 93%, 56%);
+  --chart-4: hsl(147, 79%, 42%);
+  --chart-5: hsl(341, 75%, 51%);
+  --sidebar: hsl(0, 0%, 100%);
+  --sidebar-foreground: hsl(213, 31%, 18%);
+  --sidebar-primary: hsl(25, 75%, 47%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(35, 35%, 85%);
+  --sidebar-accent-foreground: hsl(25, 75%, 47%);
+  --sidebar-border: hsl(35, 20%, 87%);
+  --sidebar-ring: hsl(25, 75%, 47%);
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 12px;
+  --shadow-2xs: 0px 2px 0px 0px hsl(25, 75%, 47%, 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(25, 75%, 47%, 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(25, 75%, 47%, 0.00), 0px 1px 2px -1px hsl(25, 75%, 47%, 0.00);
+  --shadow: 0px 2px 0px 0px hsl(25, 75%, 47%, 0.00), 0px 1px 2px -1px hsl(25, 75%, 47%, 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(25, 75%, 47%, 0.00), 0px 2px 4px -1px hsl(25, 75%, 47%, 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(25, 75%, 47%, 0.00), 0px 4px 6px -1px hsl(25, 75%, 47%, 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(25, 75%, 47%, 0.00), 0px 8px 10px -1px hsl(25, 75%, 47%, 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(25, 75%, 47%, 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(213, 31%, 8%);
+  --foreground: hsl(35, 20%, 91%);
+  --card: hsl(213, 25%, 12%);
+  --card-foreground: hsl(35, 20%, 85%);
+  --popover: hsl(213, 31%, 8%);
+  --popover-foreground: hsl(35, 20%, 91%);
+  --primary: hsl(25, 75%, 55%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(213, 20%, 18%);
+  --secondary-foreground: hsl(35, 20%, 85%);
+  --muted: hsl(213, 15%, 15%);
+  --muted-foreground: hsl(215, 13%, 60%);
+  --accent: hsl(213, 20%, 18%);
+  --accent-foreground: hsl(25, 75%, 55%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(213, 20%, 20%);
+  --input: hsl(213, 20%, 20%);
+  --ring: hsl(25, 75%, 55%);
+  --chart-1: hsl(25, 75%, 55%);
+  --chart-2: hsl(159, 78%, 36%);
+  --chart-3: hsl(42, 93%, 56%);
+  --chart-4: hsl(147, 79%, 42%);
+  --chart-5: hsl(341, 75%, 51%);
+  --sidebar: hsl(213, 25%, 12%);
+  --sidebar-foreground: hsl(35, 20%, 85%);
+  --sidebar-primary: hsl(25, 75%, 55%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(213, 20%, 18%);
+  --sidebar-accent-foreground: hsl(25, 75%, 55%);
+  --sidebar-border: hsl(213, 20%, 20%);
+  --sidebar-ring: hsl(25, 75%, 55%);
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 12px;
+  --shadow-2xs: 0px 2px 0px 0px hsl(25, 75%, 55%, 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(25, 75%, 55%, 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(25, 75%, 55%, 0.00), 0px 1px 2px -1px hsl(25, 75%, 55%, 0.00);
+  --shadow: 0px 2px 0px 0px hsl(25, 75%, 55%, 0.00), 0px 1px 2px -1px hsl(25, 75%, 55%, 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(25, 75%, 55%, 0.00), 0px 2px 4px -1px hsl(25, 75%, 55%, 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(25, 75%, 55%, 0.00), 0px 4px 6px -1px hsl(25, 75%, 55%, 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(25, 75%, 55%, 0.00), 0px 8px 10px -1px hsl(25, 75%, 55%, 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(25, 75%, 55%, 0.00);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+/* Custom StoryConnect styles */
+.hero-gradient {
+  background: linear-gradient(135deg, hsl(25, 75%, 47%) 0%, hsl(35, 35%, 85%) 100%);
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Orange gradient variations for special sections */
+.warm-gradient {
+  background: linear-gradient(135deg, hsl(25, 75%, 47%) 0%, hsl(30, 65%, 55%) 50%, hsl(35, 35%, 85%) 100%);
+}
+
+.soft-gradient {
+  background: linear-gradient(135deg, hsl(35, 35%, 85%) 0%, hsl(35, 20%, 97%) 100%);
+}
+
+/* Custom button styles for better contrast */
+.btn-primary {
+  background: hsl(25, 75%, 47%);
+  color: hsl(0, 0%, 100%);
+  border: none;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: hsl(25, 75%, 42%);
+  opacity: 0.9;
+}
+
+.btn-secondary {
+  background: hsl(35, 35%, 85%);
+  color: hsl(213, 31%, 18%);
+  border: 1px solid hsl(35, 20%, 87%);
+  transition: all 0.2s ease;
+}
+
+.btn-secondary:hover {
+  background: hsl(35, 35%, 80%);
+}
+
+/* Card hover effects */
+.card-hover {
+  transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Text color variations */
+.text-warm-orange {
+  color: hsl(25, 75%, 47%);
+}
+
+.text-orange-light {
+  color: hsl(30, 65%, 55%);
+}
+
+.bg-warm-orange {
+  background-color: hsl(25, 75%, 47%);
+}
+
+.bg-orange-light {
+  background-color: hsl(30, 65%, 55%);
+}
+
+.bg-cream {
+  background-color: hsl(35, 20%, 97%);
+}
+
+.bg-beige {
+  background-color: hsl(35, 35%, 85%);
+}
+
+/* Focus states */
+.focus-ring {
+  outline: 2px solid hsl(25, 75%, 47%);
+  outline-offset: 2px;
+}
+
+/* Loading states */
+.loading-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: .5;
+  }
+}
